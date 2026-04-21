@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thrisha Natasha | Finals Output</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f1f5f9; }
+        .serif { font-family: 'Playfair Display', serif; }
+        .nav-glass { background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(10px); }
+        .section-box { border: 1px solid rgba(255,255,255,0.1); border-radius: 1.5rem; padding: 2.5rem; background: rgba(30, 41, 59, 0.3); }
+        
+        /* Fixed About Me Image Styles */
+        .about-grid img { width: 100%; height: 300px; object-fit: cover; border-radius: 1rem; border: 2px solid rgba(255,255,255,0.05); transition: transform 0.3s ease; }
+        .about-grid img:hover { transform: scale(1.02); border-color: #2dd4bf; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full z-50 nav-glass border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-16 flex justify-between items-center text-[10px] md:text-xs font-bold uppercase tracking-widest">
+            <div class="text-teal-400">ISHA PESIDAS</div>
+            <div class="hidden lg:flex space-x-6 text-slate-300">
+                <a href="#homepage" class="hover:text-teal-400 transition">Homepage</a>
+                <a href="#about" class="hover:text-teal-400 transition">About Me</a>
+                <a href="#environment" class="hover:text-teal-400 transition">Environment</a>
+                <a href="#goals" class="hover:text-teal-400 transition">Goals</a>
+                <a href="#future" class="hover:text-teal-400 transition">Future Me</a>
+                <a href="#photography" class="hover:text-teal-400 transition">Photography</a>
+                <a href="#brand" class="hover:text-teal-400 transition">Brand</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="homepage" class="min-h-screen flex flex-col justify-center items-center text-center px-6">
+        <div class="p-12 border border-white/5 rounded-full bg-slate-900/50 mb-8 shadow-2xl">
+             <h1 class="text-7xl md:text-9xl font-black serif italic tracking-tighter">Isha.</h1>
+        </div>
+        <p class="text-teal-500 uppercase tracking-[0.5em] text-sm font-bold">Personal Website Portfolio</p>
+    </section>
+
+    <section id="about" class="py-24 max-w-6xl mx-auto px-6">
+        <h2 class="text-4xl serif mb-12 border-l-4 border-teal-500 pl-6 italic">About Me</h2>
+        
+        <div class="about-grid grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
+            <img src="image_1.jpg" alt="Isha 1">
+            <img src="image_2.jpg" alt="Isha 2">
+            <img src="image_3.jpg" alt="Isha 3">
+            <img src="image_4.jpg" alt="Isha 4">
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-12 bg-slate-900/40 p-10 rounded-3xl border border-white/5">
+            <div class="space-y-6">
+                <h3 class="text-teal-400 font-bold uppercase text-xs tracking-widest">Personal Details</h3>
+                <div class="space-y-2 text-sm text-slate-400">
+                    <p><b class="text-slate-200">Full Name:</b> Thrisha Natasha M. Pesidas</p>
+                    <p><b class="text-slate-200">Nickname:</b> Isha</p>
+                    <p><b class="text-slate-200">Age:</b> 19 (Happy Birthday!)</p>
+                    <p><b class="text-slate-200">Birthdate:</b> April 21, 2007</p>
+                    <p><b class="text-slate-200">Height:</b> 5'2</p>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <h3 class="text-purple-400 font-bold uppercase text-xs tracking-widest">Education & Skills</h3>
+                <div class="space-y-2 text-sm text-slate-400">
+                    <p><b class="text-slate-200">SHS:</b> Graduated with Honors</p>
+                    <p><b class="text-slate-200">Achievement:</b> 1st Place Quiz Bee (HUMSS)</p>
+                    <p><b class="text-slate-200">Creative:</b> Satin Flowers, LEGO Blocks, Diamond Art</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="socmed" class="py-12 border-y border-white/5 bg-slate-900/20">
+        <div class="flex flex-wrap justify-center gap-8 md:gap-16 text-teal-500 font-bold italic text-sm">
+            <a href="#" class="hover:text-white transition">FB: Thrisha Natasha Pesidas</a>
+            <span>Mobile: 0947 540 2535</span>
+            <a href="mailto:ishatasha@gmail.com" class="hover:text-white transition">ishatasha@gmail.com</a>
+        </div>
+    </section>
+
+    <section id="environment" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="section-box border-teal-500/20">
+            <h2 class="text-3xl serif mb-8 border-l-4 border-teal-500 pl-6">My Environment</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                
+                <div>
+                    <p class="text-slate-400 leading-relaxed italic text-lg">
+                        "In my home environment, we have been living in the same house for 15 years... It has become a peaceful and calm place where we can relax after a long day. It provides a sense of security, happiness, and stability."
+                    </p>
+                    <div class="mt-6 flex items-center gap-3">
+                        <span class="relative flex h-3 w-3">
+                          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+                          <span class="relative inline-flex rounded-full h-3 w-3 bg-teal-500"></span>
+                        </span>
+                        <p class="text-teal-500 text-[10px] uppercase tracking-widest font-bold">Click the photo to see more</p>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center md:justify-end">
+                    <div class="relative w-full max-w-sm aspect-[4/3] overflow-hidden rounded-2xl border-4 border-white/5 shadow-2xl cursor-pointer group">
+                        <img id="envToggle" 
+                             src="image_5.jpg" 
+                             onclick="swapImage()" 
+                             alt="Home View" 
+                             class="w-full h-full object-cover transition-all duration-500 group-hover:scale-105">
+                        
+                        <div class="absolute inset-0 bg-teal-900/20 opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none flex items-center justify-center">
+                            <span class="bg-black/50 backdrop-blur-md px-4 py-2 rounded-full text-xs font-bold border border-white/10">TAP TO SWAP</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function swapImage() {
+            const img = document.getElementById('envToggle');
+            // Swaps between 5.jpg and 6.jpg
+            if (img.src.includes('5.jpg')) {
+                img.style.opacity = '0';
+                setTimeout(() => {
+                    img.src = '6.jpg';
+                    img.style.opacity = '1';
+                }, 200);
+            } else {
+                img.style.opacity = '0';
+                setTimeout(() => {
+                    img.src = '5.jpg';
+                    img.style.opacity = '1';
+                }, 200);
+            }
+        }
+    </script>
+
+    <section id="goals" class="py-24 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl serif mb-12 text-center italic">My Goals</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 bg-[#0f172a] rounded-2xl border border-white/5">
+                    <h4 class="text-teal-400 font-bold mb-4 uppercase text-[10px] tracking-widest">Academic</h4>
+                    <ul class="text-xs text-slate-400 space-y-2 italic">
+                        <li>• Graduate Cum Laude</li>
+                        <li>• Secure Professional License</li>
+                    </ul>
+                </div>
+                <div class="p-8 bg-[#0f172a] rounded-2xl border border-white/5">
+                    <h4 class="text-purple-400 font-bold mb-4 uppercase text-[10px] tracking-widest">Financial</h4>
+                    <ul class="text-xs text-slate-400 space-y-2 italic">
+                        <li>• Stable High-Value Career</li>
+                        <li>• Own House and Lot</li>
+                    </ul>
+                </div>
+                <div class="p-8 bg-[#0f172a] rounded-2xl border border-white/5">
+                    <h4 class="text-emerald-400 font-bold mb-4 uppercase text-[10px] tracking-widest">Life</h4>
+                    <ul class="text-xs text-slate-400 space-y-2 italic">
+                        <li>• Travel all 82 PH Provinces</li>
+                        <li>• Boutique Owner</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="future" class="py-24 max-w-3xl mx-auto px-6 text-center">
+        <h2 class="text-4xl serif italic mb-8 text-teal-400">My Future Me</h2>
+        <div class="p-10 border-y border-white/10">
+            <p class="text-lg text-slate-300 leading-relaxed italic">
+                "I see myself as a successful educator and a flower boutique owner... living a life full of happiness, surrounded by healthy family and the warmth of a home filled with love."
+            </p>
+        </div>
+    </section>
+
+    <section id="photography" class="py-24 bg-[#020617]">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl serif mb-12 italic border-l-4 border-teal-500 pl-6">Street Photography</h2>
+            
+            <div class="flex flex-col items-center space-y-16">
+                <div class="w-full aspect-video bg-slate-900 rounded-2xl border border-white/5 overflow-hidden flex items-center justify-center group shadow-2xl">
+                    <img src="image_7.jpg" alt="Main Street Photo" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                </div>
+
+                <div class="w-full space-y-12 text-left max-w-3xl">
+                    <div class="grid gap-10">
+                        <div class="space-y-3">
+                            <h4 class="text-teal-400 font-bold uppercase text-[10px] tracking-widest">01. The Story</h4>
+                            <p class="text-slate-300 leading-relaxed italic">"Even as the school year ends for others, college students continue walking with purpose. Under the soft morning light, their journey reflects determination. While others take a break, they keep moving forward, embracing the demands of college life."</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h4 class="text-teal-400 font-bold uppercase text-[10px] tracking-widest">02. The Subject</h4>
+                            <p class="text-slate-300 leading-relaxed italic">"I chose this as a symbol of everyday reality—the street reflects moments where students laugh, cry, and reconnect. It captures simple routines, like eating at nearby siomai stores, representing the shared memories formed in this stage of life."</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h4 class="text-teal-400 font-bold uppercase text-[10px] tracking-widest">03. Effectiveness</h4>
+                            <p class="text-slate-300 leading-relaxed italic">"The Fuji Cam filter enhances the colors with a warm, nostalgic tone. The composition leads the eye toward the students and tricycle, adding depth to a realistic and relatable moment."</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h4 class="text-teal-400 font-bold uppercase text-[10px] tracking-widest">04. Challenges</h4>
+                            <p class="text-slate-300 leading-relaxed italic">"Capturing the right moment was difficult because everyone was in motion. Balancing timing while students and motorcycles passed quickly required a lot of patience."</p>
+                        </div>
+
+                        <div class="space-y-3">
+                            <h4 class="text-teal-400 font-bold uppercase text-[10px] tracking-widest">05. Improvements</h4>
+                            <p class="text-slate-300 leading-relaxed italic">"Next time, I'll anticipate the movement better to capture more focused subjects and adjust my exposure settings to enhance the natural details."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+                    <div class="aspect-square bg-slate-900 rounded-xl border border-white/5 overflow-hidden">
+                        <img src="image_8.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="aspect-square bg-slate-900 rounded-xl border border-white/5 overflow-hidden">
+                        <img src="image_9.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="aspect-square bg-slate-900 rounded-xl border border-white/5 overflow-hidden">
+                        <img src="image_10.jpg" class="w-full h-full object-cover hover:scale-110 transition duration-500">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="brand" class="py-24 max-w-5xl mx-auto px-6 text-center">
+        <div class="section-box border-teal-500/40 bg-gradient-to-b from-slate-900 to-[#0f172a]">
+            <h2 class="text-3xl serif mb-4 italic text-teal-400">Mahalima Flower Crafts</h2>
+            <p class="text-teal-500/60 uppercase tracking-[0.3em] text-[10px] font-bold mb-10">“Crafted with love, inspired by five”</p>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center text-left">
+                <div class="relative w-64 h-64 mx-auto group">
+                    <div class="absolute inset-0 bg-teal-500/20 rounded-full blur-2xl group-hover:bg-blue-500/20 transition-colors duration-700"></div>
+                    <div class="relative w-full h-full bg-white rounded-full overflow-hidden border-8 border-white/10 flex items-center justify-center shadow-2xl">
+                        <img src="image_11.jpg" alt="Mahalima Logo" class="w-4/5 h-4/5 object-contain transition-transform duration-500 group-hover:scale-110">
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <p class="text-slate-300 leading-relaxed text-sm">
+                        Mahalima represents my passion for creating handmade satin and fuzzy wire flowers. The name is inspired by <span class="text-teal-400 font-semibold">SB19</span>, combining <i class="text-slate-100">"mahal"</i> (love) and <i class="text-slate-100">"lima"</i> (five), symbolizing the connection between the group and A’TIN.
+                    </p>
+                    <div class="flex gap-4">
+                        <div class="flex-1 p-4 bg-blue-500/10 border border-blue-500/20 rounded-xl text-[11px]">
+                            <b class="text-blue-400 block mb-1 uppercase tracking-tighter">Blue</b> Peace and calmness.
+                        </div>
+                        <div class="flex-1 p-4 bg-emerald-500/10 border border-emerald-500/20 rounded-xl text-[11px]">
+                            <b class="text-emerald-400 block mb-1 uppercase tracking-tighter">Green</b> Nature and growth.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="brand" class="py-24 max-w-5xl mx-auto px-6 text-center">
+        <div class="section-box border-teal-500/40 bg-gradient-to-b from-slate-900 to-[#0f172a]">
+            <h2 class="text-3xl serif mb-10 italic text-teal-400">My Brand, My Logo</h2>
+            
+            <div class="relative w-48 h-48 mx-auto mb-8 group">
+                <div class="absolute inset-0 bg-teal-500/20 rounded-full blur-2xl group-hover:blur-3xl transition-all"></div>
+                <div class="relative w-full h-full bg-white rounded-full overflow-hidden border-4 border-white/10 flex items-center justify-center shadow-2xl">
+                    <img src="image_11.jpg" alt="My Logo" class="w-3/4 h-3/4 object-contain" onerror="this.style.opacity='0'">
+                    <span class="absolute text-slate-400 text-[10px] font-bold uppercase pointer-events-none">Logo Holder</span>
+                </div>
+            </div>
+
+            <p class="text-sm text-slate-400 italic font-medium">Isha Pesidas | Growth • Integrity • Creativity</p>
+        </div>
+    </section>
+
+    <footer class="py-40 text-center">
+        <h2 class="text-6xl md:text-8xl serif italic text-teal-400 mb-6">Thank You</h2>
+        <p class="text-slate-700 uppercase tracking-[0.6em] text-[10px] font-bold">End of Final's Output Presentation</p>
+        <div class="mt-20 text-slate-800 text-[8px]">Thrisha Natasha Pesidas © 2026</div>
+    </footer>
+
+</body>
+</html>
